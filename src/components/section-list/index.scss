@@ -1,0 +1,40 @@
+@use '../../variables.scss' as *;
+
+.section-container{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	.section-container__date{
+		text-align: left;
+		width: 20%;
+	}
+	.section-list-container{
+		width: 80%;
+	}
+	.section-list_top{
+		display: flex;
+		justify-content: space-between;
+	}
+		.section-list{
+			font-size: $text-size;
+			text-align: left;
+			
+		}
+		.section-list__header{
+			font-size: $text-size;
+			color: $text-color;
+			font-style: italic;
+			text-align: left;
+		}
+}
+@media (max-width: 500px) {
+	.section-container {
+			flex-direction: column;
+			.section-list_top {
+					flex-direction: column;
+					align-items: flex-start;
+					justify-content: space-around;
+				}
+	}
+		
+}

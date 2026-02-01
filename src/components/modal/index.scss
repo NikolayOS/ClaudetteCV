@@ -1,0 +1,15 @@
+.modal{
+	display: none;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 400px;
+	background-color: #5f5d5da1;
+	padding: 20px;
+	textarea{
+		width: 90%;
+		min-height: 250px;
+		resize: none;
+	}
+}

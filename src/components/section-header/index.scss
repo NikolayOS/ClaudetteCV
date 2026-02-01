@@ -1,0 +1,9 @@
+@use '../../variables.scss' as *;
+
+.section-header{
+	font-size: $section-header-text_size;
+	color: $header-color;
+	text-transform: uppercase;
+	text-align: left;
+	border-bottom: 1px solid #000000;
+}

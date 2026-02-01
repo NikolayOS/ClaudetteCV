@@ -1,0 +1,9 @@
+@use '../../variables.scss' as *;
+
+.section-pre-header{
+	color: $header-color;
+	font-size: $text-size;
+	display: flex;
+	justify-content: left;
+
+}

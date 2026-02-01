@@ -1,0 +1,20 @@
+@use '../../variables.scss' as *;
+
+.cv-container{
+	margin: 0 auto;
+	width: 100%;
+	padding: 0 30px;
+	.cv-contacts{
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		align-items: center;
+	}
+}
+
+@media (max-width: 500px) {
+	.cv-contacts {
+			flex-direction: column;
+			flex-wrap: wrap;
+		}
+}

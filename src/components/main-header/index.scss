@@ -1,0 +1,7 @@
+@use '../../variables.scss' as *;
+
+.cv-header {
+  font-size: 15px;
+  font-weight: bold;
+  color: $header-color;
+}

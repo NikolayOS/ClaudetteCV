@@ -1,0 +1,14 @@
+@use '../../variables.scss' as *;
+
+.comments-sidebar{
+	font-size: $text-size;
+	background-color: #0000001f;
+	padding: 10px;
+	border: 1px solid #000000;
+	width: 20%;
+	.comment-header{
+		display: flex;
+		flex-wrap: wrap;
+		font-size: $section-header-text_size;
+	}
+}
